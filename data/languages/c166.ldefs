@@ -26,5 +26,16 @@
             id="C167CS:LE:16:default">
     <description>Infineon C167CS Dual CAN</description>
     <compiler name="tasking" spec="c166.cspec" id="tasking"/>
-  </language> 
+  </language>
+  <language processor="ST ST10F275"
+          endian="little"
+          size="16"
+          variant="ST10F275"
+          version="1.0"
+          slafile="c166.sla"
+          processorspec="st10f275.pspec"
+          id="ST10F275:LE:16:default">
+  <description>ST10F276 (ST10/C166 family)</description>
+  <compiler name="tasking" spec="c166.cspec" id="tasking"/>
+  </language>
 </language_definitions>
